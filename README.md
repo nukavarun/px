@@ -10,8 +10,8 @@ A lightweight, zero-dependency single page web starter served locally on `http:/
 - `serve.ps1` — Built-in Windows PowerShell static HTTP server (port `8081`)
 - `start.cmd` — One-click launcher for `serve.ps1`
 
-## Run Locally
-## Run Locally
+### Run Locally
+
 
 Run the launcher from this folder (or double-click `start.cmd`):
 
