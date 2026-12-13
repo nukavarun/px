@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PX — Simple Single Page App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>PX Studio</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#playground">Playground</a>
+        <a href="#about">About</a>
+        <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Toggle color theme">
+          <span id="theme-label">Dark</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Running on localhost:8081</p>
+      <h1>A clean, zero-dependency single page starter.</h1>
+      <p class="lead">
+        Built with plain HTML, CSS, and vanilla JavaScript. No frameworks, no build step,
+        ready to customize and serve locally.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#playground">Try Interactive Demo</a>
+        <a class="btn btn-outline" href="#features">Explore Structure</a>
+      </div>
+    </section>
+
+    <section id="features" class="section container">
+      <div class="section-head">
+        <h2>What's Included</h2>
+        <p>Everything stays lightweight, readable, and easy to extend.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Semantic HTML</h3>
+          <p>Clean document structure in <code>index.html</code> with accessible landmarks and responsive viewport setup.</p>
+        </article>
+        <article class="card">
+          <h3>Modern CSS</h3>
+          <p>CSS variables, responsive grid cards, and automatic light/dark theme support in <code>styles.css</code>.</p>
+        </article>
+        <article class="card">
+          <h3>Vanilla JS</h3>
+          <p>Zero-dependency interactivity in <code>app.js</code> with local persistence via <code>localStorage</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="playground" class="section container">
+      <div class="section-head">
+        <h2>Interactive Scratchpad</h2>
+        <p>Test live DOM updates and local persistence right on the page.</p>
+      </div>
+      <div class="playground-box">
+        <form id="note-form" class="note-form">
+          <input
+            id="note-input"
+            type="text"
+            placeholder="Add a quick item or task..."
+            maxlength="120"
+            required
+          />
+          <button class="btn btn-primary" type="submit">Add Item</button>
+        </form>
+        <ul id="note-list" class="note-list" aria-live="polite"></ul>
+        <div class="playground-footer">
+          <span id="note-count">0 items</span>
+          <button id="clear-notes" class="btn btn-ghost" type="button">Clear all</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="about-banner">
+        <div>
+          <h2>Ready for your ideas</h2>
+          <p>Edit <code>index.html</code>, <code>styles.css</code>, or <code>app.js</code> and refresh your browser to see changes immediately.</p>
+        </div>
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Local Server Ready
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>PX Single Page Project &middot; Served at <code>http://localhost:8081</code></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
