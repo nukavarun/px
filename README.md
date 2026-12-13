@@ -11,6 +11,7 @@ A lightweight, zero-dependency single page web starter served locally on `http:/
 - `start.cmd` — One-click launcher for `serve.ps1`
 
 ## Run Locally
+hi
 
 Run the launcher from this folder (or double-click `start.cmd`):
 
