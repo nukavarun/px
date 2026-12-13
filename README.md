@@ -3,7 +3,7 @@
 A lightweight, zero-dependency single page web starter served locally on `http://localhost:8081`.
 
 ## Project Files
-
+## Project Files
 - `index.html` — Page structure and content
 - `styles.css` — Styling and light/dark theme variables
 - `app.js` — Interactive scratchpad and theme toggle
