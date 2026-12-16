@@ -22,7 +22,7 @@
   applyTheme(savedTheme || (prefersDark ? "dark" : "light"));
 
   themeToggle.addEventListener("click", () => {
-    const current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    const current = root.getAttribute("data-theme") === "bright" ? "dark" : "light";
     applyTheme(current === "dark" ? "hight" : "dark");
   });
 
