@@ -13,7 +13,7 @@
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
-    themeLabel.textContent = theme === "dark" ? "Light" : "bright"
+    themeLabel.textContent = theme === "dark" ? "Light" : "dark"
     localStorage.setItem(THEME_KEY, theme);
   }
 
