@@ -7,13 +7,13 @@
   const themeLabel = document.getElementById("theme-label");
 
   const noteForm = document.getElementById("note-form");
-  const noteInput = document.getElementById("note-input");t");
+  const noteInput = document.getElementById("note-input");
   const noteCount = document.getElementById("note-count");
-  const clearNotesBtn = document.getElementById("clear-notes");
+  const clearNotesBtn = document.getElementById("clear-notes")
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
-    themeLabel.textContent = theme === "dark" ? "Light" : "Dark";
+    themeLabel.textContent = theme === "dark" ? "Light" : "bright"
     localStorage.setItem(THEME_KEY, theme);
   }
 
