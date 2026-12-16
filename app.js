@@ -13,7 +13,7 @@
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
-    themeLabel.textContent = theme === "dark" ? "Light" : "dark"
+    themeLabel.textContent = theme === "dark" ? "Light" : "bright "
     localStorage.setItem(THEME_KEY, theme);
   }
 
@@ -23,7 +23,7 @@
 
   themeToggle.addEventListener("click", () => {
     const current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
-    applyTheme(current === "dark" ? "light" : "dark");
+    applyTheme(current === "dark" ? "hight" : "dark");
   });
 
   function loadNotes() {
