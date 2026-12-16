@@ -1,4 +1,4 @@
-# PX — Simple Single Page Project
+-# PX — Simple Single Page Project
 
 A lightweight, zero-dependency single page web starter served locally on `http://localhost:8081`.
 
